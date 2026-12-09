@@ -31,3 +31,14 @@ assignment programs.
 Open the Python files using Python
 and execute the programs.
 
+## Learning Outcomes
+
+1. Learned Python programming.
+2. Practiced functions and loops.
+3. Learned to use Python modules.
+4. Learned GitHub file uploading.
+
+
+
+
+
