@@ -38,6 +38,13 @@ and execute the programs.
 3. Learned to use Python modules.
 4. Learned GitHub file uploading.
 
+## Conclusion
+
+All Python assignment programs were
+successfully created and uploaded to GitHub.
+
+The programs help in understanding basic
+Python concepts and programming logic.
 
 
 
